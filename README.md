@@ -447,7 +447,7 @@ This project was developed with AI assistance. AI was used for:
 
 ## 📝 License
 
-This project is built for Zorvyn - Financial Technology Solutions for just assesment purposes please do not use it for production purposes as it may have may some flaws and security issues.
+This project is built for Practice - Just for just practical purposes please do not use it for production purposes as it may have may some flaws and security issues.
 
 ---
 
